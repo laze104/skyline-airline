@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>스카이라인 항공 경영</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap">
+</head>
+<body>
+  <!--APP-->
+  <div id="globe"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="hud">
+    <div class="brand"><span class="tail" id="tailCode">SK</span><div><b id="brandName">스카이라인 항공</b><small id="brandTitle">신생 항공사</small></div></div>
+    <div class="stats">
+      <div class="stat"><span class="si" data-ico="cash"></span><div><small>현금</small><b id="hCash">-</b></div></div>
+      <div class="stat"><span class="si" data-ico="trend"></span><div><small>주간 손익</small><b id="hProfit">-</b></div></div>
+      <div class="stat hide-m"><span class="si" data-ico="users"></span><div><small>주간 승객</small><b id="hPax">-</b></div></div>
+      <div class="stat hide-m"><span class="si" data-ico="star"></span><div><small>평판</small><b id="hRep">-</b></div></div>
+      <div class="stat hide-m"><span class="si" data-ico="fuel"></span><div><small>제트유 /kg</small><b id="hFuel">-</b></div></div>
+      <div class="stat hide-m"><span class="si" data-ico="calendar"></span><div><small>날짜</small><b id="hDate">-</b></div></div>
+      <div class="stat show-m"><div><small id="hYearS">날짜</small><b id="hDateS">-</b></div></div>
+    </div>
+    <div class="speed" role="group" aria-label="게임 속도">
+      <i class="speed-glow" aria-hidden="true"></i>
+      <button id="sp0" aria-pressed="true" title="일시정지 (스페이스)" aria-label="일시정지"></button>
+      <button id="sp1" aria-pressed="false" title="보통" aria-label="보통 속도">1×</button>
+      <button id="sp2" aria-pressed="false" title="빠름" aria-label="빠른 속도">2×</button>
+      <button id="sp3" aria-pressed="false" title="매우 빠름" aria-label="매우 빠른 속도">4×</button>
+    </div>
+  </header>
+
+  <nav class="rail" id="rail" role="tablist" aria-label="메뉴"><i class="rail-ind" id="railInd" aria-hidden="true"></i></nav>
+
+  <aside class="panel" id="panel">
+    <div class="panel-head" id="panelHead"><i class="sheet-grip" aria-hidden="true"></i><h1 id="panelTitle">노선</h1><button class="fold" id="fold" title="패널 접기" aria-label="패널 접기"></button></div>
+    <div class="body" id="body"></div>
+  </aside>
+
+  <div class="more-sheet" id="moreSheet" role="menu" aria-label="전체 메뉴" hidden></div>
+  <div class="apcard" id="apcard" hidden></div>
+  <div class="maplegend" id="mapLegend" hidden></div>
+  <button class="mapbtn" id="mapBtn" aria-pressed="false" title="공항 점령 지도"><span data-ico="globe"></span><span class="ml">점령 지도</span></button>
+  <div class="toast-wrap" id="toasts" aria-live="polite"></div>
+  <div class="modal-bg" id="modal" hidden></div>
+  <!--/APP-->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
